@@ -1,6 +1,6 @@
 {
   "name": "@thenextgennexus/hr-compensation-mcp-server",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search H1B visa salaries, salary benchmarks, and job market data",
   "type": "module",
   "bin": {
@@ -36,5 +36,5 @@
     "type": "git",
     "url": "https://github.com/TheNextGenNexus/business-data-mcp-servers"
   },
-  "mcpName": "io.github.thenextgennexus/hr-compensation-mcp-server"
+  "mcpName": "io.github.TheNextGenNexus/hr-compensation-mcp-server"
 }
