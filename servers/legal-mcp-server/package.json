@@ -1,5 +1,5 @@
 {
-  "name": "@nexgendata/legal-mcp-server",
+  "name": "@thenextgennexus/legal-mcp-server",
   "version": "1.0.0",
   "description": "Search court records, patents, and trademarks for legal research",
   "type": "module",

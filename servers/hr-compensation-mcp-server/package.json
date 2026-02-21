@@ -1,5 +1,5 @@
 {
-  "name": "@nexgendata/hr-compensation-mcp-server",
+  "name": "@thenextgennexus/hr-compensation-mcp-server",
   "version": "1.0.0",
   "description": "Search H1B visa salaries, salary benchmarks, and job market data",
   "type": "module",

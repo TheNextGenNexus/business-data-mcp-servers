@@ -1,5 +1,5 @@
 {
-  "name": "@nexgendata/google-maps-mcp-server",
+  "name": "@thenextgennexus/google-maps-mcp-server",
   "version": "1.0.0",
   "description": "Search local businesses, generate leads, and validate emails via Google Maps data",
   "type": "module",
