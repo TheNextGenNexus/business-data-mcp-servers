@@ -1,6 +1,6 @@
 # Google Maps MCP Server
 
-Search local businesses, generate leads, and validate emails via Google Maps data — powered by [nexgendata](https://apify.com/nexgendata) on Apify.
+Search local businesses, generate leads, and validate emails via Google Maps data — powered by [nexgendata](https://apify.com/nexgendata?fpr=2ayu9b) on Apify.
 
 ## Quick Start
 
@@ -62,7 +62,7 @@ This MCP server acts as a local stdio bridge to the [nexgendata Apify MCP endpoi
 
 ## Links
 
-- [Apify Store](https://apify.com/nexgendata/google-maps-mcp-server)
+- [Apify Store](https://apify.com/nexgendata/google-maps-mcp-server?fpr=2ayu9b)
 - [GitHub Repository](https://github.com/TheNextGenNexus/business-data-mcp-servers)
 - [nexgendata Blog](https://thenextgennexus.com)
 
